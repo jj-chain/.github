@@ -29,6 +29,8 @@ Money is open, conversation is closed. Everyone can see what the network earned;
 
 JJ is an experiment. It is not on mainnet and there is no public network yet. A small test network runs at home. A public test network comes next.
 
+Site: **[jj-chain.com](https://jj-chain.com/)**
+
 ## Got a gripe? Good.
 
-We publish JJ so that it can be broken. If you find a hole, we want to hear it. The address for that will be **jj.gripe**; it opens together with the public test network.
+We publish JJ so that it can be broken. If you find a hole, we want to hear it. Start at **[jj.gripe](https://jj-chain.com/gripe/)**. Open reporting, with rewards in JJ, begins with the public test network.
