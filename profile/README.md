@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="jj-logo.png" alt="JJ" width="360">
+  <img src="jj-logo-canli.webp" alt="JJ" width="420">
 </p>
 
 # JJ
